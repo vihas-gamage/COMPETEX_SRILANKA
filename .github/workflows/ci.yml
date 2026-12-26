@@ -1,0 +1,74 @@
+name: COMPETEX CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend-and-evals:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: competex
+          POSTGRES_PASSWORD: competex_ci_password
+          POSTGRES_DB: competex_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: |
+          pip install -r apps/api/requirements.txt
+          pip install -r apps/api/requirements-dev.txt
+      - name: Lint Python
+        run: ruff check apps/api/app workers evals
+      - name: Run Migrations & Seed
+        env:
+          DATABASE_URL: postgresql+asyncpg://competex:competex_ci_password@localhost:5432/competex_test
+        run: |
+          cd apps/api
+          alembic upgrade head
+          python -m app.db.seed
+      - name: Run Backend Tests
+        env:
+          DATABASE_URL: sqlite+aiosqlite:///./test_ci.db
+        run: |
+          cd apps/api
+          pytest -v --cov=app --cov-report=term-missing
+      - name: Run Extraction Evaluation Golden Set
+        run: python -m evals.runner --fail-under-f1 0.80
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Frontend Dependencies
+        working-directory: apps/web
+        run: npm ci
+      - name: Typecheck & Unit Tests
+        working-directory: apps/web
+        run: |
+          npm run typecheck
+          npm run test
+      - name: Production Build
+        working-directory: apps/web
+        env:
+          NEXT_PUBLIC_APP_ENV: production
+          NEXT_PUBLIC_API_URL: https://api.competex.lk/api/v1
+          NEXT_PUBLIC_SITE_URL: https://competex.lk
+        run: npm run build

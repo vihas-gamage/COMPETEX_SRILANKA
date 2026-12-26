@@ -1,0 +1,175 @@
+/* ==========================================================================
+   COMPETEX Sri Lanka — "Editorial Precision" OKLCH Design Tokens (§7.2)
+   Components consume CSS variables ONLY — never raw hex values.
+   WCAG 2.2 AA contrast verified in both dark and warm off-white light themes.
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --font-inter: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sinhala: "Noto Sans Sinhala", "Iskoola Pota", sans-serif;
+  --font-tamil: "Noto Sans Tamil", "Latha", sans-serif;
+
+  /* Near-black navy surfaces with 3 crisp elevation steps */
+  --bg: oklch(0.125 0.022 258);
+  --surface-1: oklch(0.162 0.024 258);
+  --surface-2: oklch(0.202 0.026 258);
+  --surface-3: oklch(0.248 0.028 258);
+
+  /* Crisp 1px structural borders */
+  --border: oklch(0.29 0.022 258 / 0.7);
+  --border-strong: oklch(0.42 0.03 258 / 0.85);
+
+  /* Typography hierarchy (all >= 4.5:1 AA on dark surfaces) */
+  --fg: oklch(0.968 0.006 258);
+  --fg-muted: oklch(0.76 0.014 258);
+  --fg-subtle: oklch(0.62 0.016 258);
+
+  /* Electric Blue -> Violet accent (reserved for primary CTA, brand mark, focus rings) */
+  --accent: oklch(0.66 0.21 262);
+  --accent-violet: oklch(0.62 0.22 292);
+  --accent-fg: oklch(0.985 0.005 262);
+  --accent-gradient: linear-gradient(135deg, var(--accent), var(--accent-violet));
+  --focus-ring: oklch(0.70 0.21 268);
+
+  /* Coherent Deadline Urgency Scale (§7.2) */
+  --urgency-open: oklch(0.74 0.16 172);
+  --urgency-open-bg: oklch(0.74 0.16 172 / 0.14);
+  --urgency-soon: oklch(0.80 0.16 82);
+  --urgency-soon-bg: oklch(0.80 0.16 82 / 0.14);
+  --urgency-urgent: oklch(0.73 0.18 50);
+  --urgency-urgent-bg: oklch(0.73 0.18 50 / 0.16);
+  --urgency-critical: oklch(0.67 0.21 24);
+  --urgency-critical-bg: oklch(0.67 0.21 24 / 0.16);
+  --urgency-closed: oklch(0.60 0.015 258);
+  --urgency-closed-bg: oklch(0.60 0.015 258 / 0.12);
+
+  /* Fixed Category Palette (12% fill chips, full strength icon) */
+  --cat-tech: oklch(0.70 0.18 250);
+  --cat-tech-bg: oklch(0.70 0.18 250 / 0.13);
+  --cat-academic: oklch(0.74 0.16 168);
+  --cat-academic-bg: oklch(0.74 0.16 168 / 0.13);
+  --cat-business: oklch(0.79 0.16 78);
+  --cat-business-bg: oklch(0.79 0.16 78 / 0.13);
+  --cat-creative: oklch(0.72 0.19 328);
+  --cat-creative-bg: oklch(0.72 0.19 328 / 0.13);
+  --cat-sports: oklch(0.73 0.18 38);
+  --cat-sports-bg: oklch(0.73 0.18 38 / 0.13);
+
+  /* Verification Trust Colors */
+  --trust-verified: oklch(0.74 0.16 172);
+  --trust-confirmed: oklch(0.70 0.17 250);
+  --trust-community: oklch(0.76 0.10 285);
+  --trust-review: oklch(0.80 0.16 82);
+
+  /* Radii & Motion */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --ease-editorial: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-micro: 120ms;
+  --dur-ui: 200ms;
+  --dur-layout: 320ms;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Warm off-white editorial paper (never pure sterile white) */
+  --bg: oklch(0.975 0.008 88);
+  --surface-1: oklch(0.992 0.004 88);
+  --surface-2: oklch(0.952 0.010 88);
+  --surface-3: oklch(0.922 0.012 88);
+
+  --border: oklch(0.86 0.012 88);
+  --border-strong: oklch(0.72 0.016 258);
+
+  --fg: oklch(0.17 0.025 258);
+  --fg-muted: oklch(0.40 0.022 258);
+  --fg-subtle: oklch(0.50 0.018 258);
+
+  --accent: oklch(0.52 0.22 262);
+  --accent-violet: oklch(0.49 0.22 292);
+  --accent-fg: oklch(0.99 0.004 262);
+  --accent-gradient: linear-gradient(135deg, var(--accent), var(--accent-violet));
+  --focus-ring: oklch(0.52 0.22 262);
+
+  --urgency-open: oklch(0.46 0.14 172);
+  --urgency-open-bg: oklch(0.46 0.14 172 / 0.12);
+  --urgency-soon: oklch(0.54 0.15 78);
+  --urgency-soon-bg: oklch(0.54 0.15 78 / 0.12);
+  --urgency-urgent: oklch(0.53 0.18 45);
+  --urgency-urgent-bg: oklch(0.53 0.18 45 / 0.12);
+  --urgency-critical: oklch(0.50 0.20 24);
+  --urgency-critical-bg: oklch(0.50 0.20 24 / 0.12);
+  --urgency-closed: oklch(0.48 0.015 258);
+  --urgency-closed-bg: oklch(0.48 0.015 258 / 0.10);
+
+  --cat-tech: oklch(0.48 0.19 255);
+  --cat-tech-bg: oklch(0.48 0.19 255 / 0.11);
+  --cat-academic: oklch(0.46 0.15 170);
+  --cat-academic-bg: oklch(0.46 0.15 170 / 0.11);
+  --cat-business: oklch(0.52 0.16 74);
+  --cat-business-bg: oklch(0.52 0.16 74 / 0.11);
+  --cat-creative: oklch(0.50 0.19 328);
+  --cat-creative-bg: oklch(0.50 0.19 328 / 0.11);
+  --cat-sports: oklch(0.52 0.18 38);
+  --cat-sports-bg: oklch(0.52 0.18 38 / 0.11);
+
+  --trust-verified: oklch(0.46 0.15 172);
+  --trust-confirmed: oklch(0.48 0.18 255);
+  --trust-community: oklch(0.48 0.14 288);
+  --trust-review: oklch(0.54 0.15 78);
+}
+
+/* Fluid editorial type scale (§7.2) */
+.text-display-xl { font-size: clamp(2.25rem, 4.5vw, 4.25rem); line-height: 1.05; letter-spacing: -0.03em; }
+.text-display-lg { font-size: clamp(1.75rem, 3vw, 2.75rem); line-height: 1.1; letter-spacing: -0.025em; }
+.text-display-md { font-size: clamp(1.375rem, 2vw, 1.875rem); line-height: 1.2; letter-spacing: -0.02em; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+/* Sinhala / Tamil comfortable vertical rhythm */
+[lang="si"], [lang="ta"] {
+  line-height: 1.65;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Slow pulse for <= 24h critical deadline dot */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.82); }
+}
+.animate-pulse-slow {
+  animation: pulse-slow 2s var(--ease-editorial) infinite;
+}
+
+/* Editorial card hover: border brightens + 2px lift, no bouncy scale */
+.editorial-card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  transition: transform var(--dur-ui) var(--ease-editorial), border-color var(--dur-ui) var(--ease-editorial), background-color var(--dur-ui) var(--ease-editorial);
+}
+.editorial-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .editorial-card:hover {
+    transform: none;
+  }
+}

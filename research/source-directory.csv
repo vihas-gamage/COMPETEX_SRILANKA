@@ -1,0 +1,71 @@
+id,name,org_type,url,categories,discovery_method,robots_allows,tos_notes,observed_update_frequency,status,evidence_url,checked_at
+src-001,University of Colombo,state_university,https://cmb.ac.lk,"academic,technology,business,creative",rss,unknown,RSS feed detected,unknown,verified,https://cmb.ac.lk,2026-12-11T15:50:15.274551+00:00
+src-002,University of Colombo School of Computing (UCSC),university_faculty,https://ucsc.cmb.ac.lk,"technology,academic",rss,yes,RSS feed detected,unknown,verified,https://ucsc.cmb.ac.lk,2026-12-11T15:50:15.276508+00:00
+src-003,University of Moratuwa,state_university,https://uom.lk,"technology,engineering,academic,business",html,yes,Public webpage,unknown,verified,https://uom.lk,2026-12-11T15:50:15.276508+00:00
+src-004,University of Sri Jayewardenepura,state_university,https://www.sjp.ac.lk,"academic,business,technology,creative",rss,yes,RSS feed detected,unknown,verified,https://www.sjp.ac.lk,2026-12-11T15:50:15.279049+00:00
+src-005,University of Kelaniya,state_university,https://www.kln.ac.lk,"academic,technology,business,creative",html,unknown,Public webpage,unknown,verified,https://www.kln.ac.lk,2026-12-11T15:50:15.280319+00:00
+src-006,University of Peradeniya,state_university,https://www.pdn.ac.lk,"academic,technology,engineering,sports",rss,yes,RSS feed detected,unknown,verified,https://www.pdn.ac.lk,2026-12-11T15:50:15.281315+00:00
+src-007,University of Ruhuna,state_university,https://www.ruh.ac.lk,"academic,technology,engineering",html,unknown,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl,unknown,inaccessible,https://www.ruh.ac.lk,2026-12-11T15:50:15.282314+00:00
+src-008,University of Jaffna,state_university,https://www.jfn.ac.lk,"academic,technology,creative",html,yes,Public webpage,unknown,verified,https://jfn.ac.lk/,2026-12-11T15:50:15.284315+00:00
+src-009,Sabaragamuwa University of Sri Lanka,state_university,https://www.sab.ac.lk,"academic,technology,business",html,unknown,Public webpage,unknown,verified,https://www.sab.ac.lk,2026-12-11T15:50:15.285309+00:00
+src-010,Wayamba University of Sri Lanka,state_university,https://www.wyb.ac.lk,"academic,technology,business",rss,yes,RSS feed detected,unknown,verified,https://www.wyb.ac.lk,2026-12-11T15:50:15.286312+00:00
+src-011,Rajarata University of Sri Lanka,state_university,https://www.rjt.ac.lk,"academic,technology",rss,yes,RSS feed detected,unknown,verified,https://www.rjt.ac.lk,2026-12-11T15:50:15.287312+00:00
+src-012,Uva Wellassa University,state_university,https://www.uwu.ac.lk,"academic,technology,business",rss,yes,RSS feed detected,unknown,verified,https://www.uwu.ac.lk,2026-12-11T15:50:15.288310+00:00
+src-013,"Eastern University, Sri Lanka",state_university,https://www.esn.ac.lk,"academic,technology",html,yes,Public webpage,unknown,verified,https://www.esn.ac.lk,2026-12-11T15:50:15.779666+00:00
+src-014,South Eastern University of Sri Lanka,state_university,https://www.seu.ac.lk,"academic,technology",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://www.seu.ac.lk,2026-12-11T15:50:16.000150+00:00
+src-015,University of Vavuniya,state_university,https://vau.ac.lk,"academic,technology",rss,yes,RSS feed detected,unknown,verified,https://www.vau.ac.lk/,2026-12-11T15:50:16.000150+00:00
+src-016,Open University of Sri Lanka (OUSL),state_university,https://ou.ac.lk,"academic,technology,engineering",rss,yes,RSS feed detected,unknown,verified,https://ou.ac.lk,2026-12-11T15:50:16.015231+00:00
+src-017,General Sir John Kotelawala Defence University (KDU),state_university,https://www.kdu.ac.lk,"technology,academic,engineering",rss,yes,RSS feed detected,unknown,verified,https://kdu.ac.lk/,2026-12-11T15:50:16.363550+00:00
+src-018,Sri Lanka Institute of Information Technology (SLIIT),non_state_university,https://www.sliit.lk,"technology,engineering,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://www.sliit.lk,2026-12-11T15:50:16.613416+00:00
+src-019,Informatics Institute of Technology (IIT),non_state_university,https://www.iit.ac.lk,"technology,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://www.iit.ac.lk,2026-12-11T15:50:16.682769+00:00
+src-020,NSBM Green University,non_state_university,https://www.nsbm.ac.lk,"technology,business,creative",rss,yes,RSS feed detected,unknown,verified,https://www.nsbm.ac.lk,2026-12-11T15:50:16.799447+00:00
+src-021,CINEC Campus,non_state_university,https://www.cinec.edu,"technology,engineering,academic",sitemap,yes,HTTPError 405,unknown,inaccessible,https://www.cinec.edu,2026-12-11T15:50:17.325157+00:00
+src-022,ICBT Campus,non_state_university,https://icbt.lk,"technology,business",rss,yes,RSS feed detected,unknown,verified,https://icbt.lk,2026-12-11T15:50:17.336150+00:00
+src-023,National Institute of Business Management (NIBM),non_state_university,https://www.nibm.lk,"technology,business,creative",html,yes,Public webpage,unknown,verified,https://nibm.ac.lk/,2026-12-11T15:50:17.362266+00:00
+src-024,Sri Lanka Technology Campus (SLTC),non_state_university,https://sltc.ac.lk,"technology,engineering,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://sltc.ac.lk,2026-12-11T15:50:17.404751+00:00
+src-025,SLIIT CodeFest,competition_portal,https://codefest.lk,technology,rss,yes,RSS feed detected,unknown,verified,https://codefest.lk,2026-12-11T15:50:17.812798+00:00
+src-026,SLIIT Robofest,competition_portal,https://robofest.lk,technology,html,yes,Public webpage,unknown,verified,https://robofest.lk,2026-12-11T15:50:18.016326+00:00
+src-027,MoraXtreme (IEEE UoM),student_society,https://www.moraxtreme.lk,technology,html,unknown,Public webpage,unknown,verified,https://www.moraxtreme.lk,2026-12-11T15:50:18.174153+00:00
+src-028,Sri Lankan Robotics Challenge (SLRC UoM),student_society,https://slrc.uom.lk,technology,html,unknown,URLError: <urlopen error [Errno 11001] getaddrinfo failed>,unknown,inaccessible,https://slrc.uom.lk,2026-12-11T15:50:18.218991+00:00
+src-029,hackX (IMSSA University of Kelaniya),student_society,https://hackx.lk,"technology,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://hackx.lk,2026-12-11T15:50:18.219987+00:00
+src-030,hackX Jr. (IMSSA University of Kelaniya),student_society,https://hackxjr.lk,"technology,academic",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://hackxjr.lk,2026-12-11T15:50:18.265246+00:00
+src-031,CodeSprint (IEEE IIT),student_society,https://codesprint.lk,"technology,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://codesprint.lk,2026-12-11T15:50:18.299603+00:00
+src-032,IEEE Student Branch of UCSC,student_society,https://ucscieee.lk,technology,html,yes,Public webpage,unknown,verified,https://ucscieee.lk,2026-12-11T15:50:18.680884+00:00
+src-033,MS Club of SLIIT,student_society,https://msclubsliit.org,technology,html,unknown,Public webpage,unknown,verified,https://www.msclubsliit.org/,2026-12-11T15:50:18.736551+00:00
+src-034,PearlHack (IEEE WIE Sabaragamuwa),student_society,https://pearlhack.lk,"technology,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://www.pearlhack.lk/,2026-12-11T15:50:19.015975+00:00
+src-035,AIESEC in Sri Lanka,student_society,https://aiesec.lk,"technology,business",html,unknown,HTTPError 308,unknown,inaccessible,https://aiesec.lk,2026-12-11T15:50:19.104343+00:00
+src-036,Neo Ventures (NIBM),student_society,https://neoventures.lk,"business,technology",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://neoventures.lk,2026-12-11T15:50:19.109090+00:00
+src-037,IEEE Sri Lanka Section,tech_body,https://ieee.lk,"technology,engineering",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://www.ieee.lk/,2026-12-11T15:50:19.406682+00:00
+src-038,IEEE Young Professionals Sri Lanka,tech_body,https://ieeeyp.lk,"technology,business",html,unknown,HTTPError 403,unknown,inaccessible,https://ieeeyp.lk,2026-12-11T15:50:19.642406+00:00
+src-039,IEEE Innovation Nation Sri Lanka (INSL),tech_body,https://innovationnation.lk,"business,technology",html,unknown,URLError: <urlopen error [Errno 11001] getaddrinfo failed>,unknown,inaccessible,https://innovationnation.lk,2026-12-11T15:50:19.664639+00:00
+src-040,IEEE CodeX Sri Lanka,tech_body,https://codex.ieee.lk,"technology,academic",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://codex.ieee.lk,2026-12-11T15:50:19.841897+00:00
+src-041,SLASSCOM,tech_body,https://slasscom.lk,"technology,business",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://slasscom.lk,2026-12-11T15:50:19.956473+00:00
+src-042,SLASSCOM National Ingenuity Awards (SNIA),competition_portal,https://snia.lk,"technology,business",html,yes,Public webpage,unknown,verified,https://snia.lk,2026-12-11T15:50:19.981132+00:00
+src-043,ICTA Sri Lanka,government_tech,https://www.icta.lk,"technology,business",html,unknown,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl,unknown,inaccessible,https://www.icta.lk,2026-12-11T15:50:20.126747+00:00
+src-044,Computer Society of Sri Lanka (CSSL),tech_body,https://www.cssl.lk,"technology,academic",html,yes,Public webpage,unknown,verified,https://cssl.lk/,2026-12-11T15:50:20.161939+00:00
+src-045,Institution of Engineers Sri Lanka (IESL),professional_body,https://iesl.lk,"engineering,technology,business",rss,yes,RSS feed detected,unknown,verified,https://iesl.lk/index.php?lang=en,2026-12-11T15:50:20.227597+00:00
+src-046,Sri Lanka Artificial Intelligence Olympiad (SLAIO),academic_body,https://slaio.org,"technology,academic",html,unknown,Public webpage,unknown,verified,https://www.slaio.org/,2026-12-11T15:50:20.346062+00:00
+src-047,Sri Lanka Robotics Education,tech_body,https://srilankarobotics.lk,"technology,creative",rss,yes,RSS feed detected,unknown,verified,https://srilankarobotics.lk,2026-12-11T15:50:20.497060+00:00
+src-048,Ministry of Education Sri Lanka,government,https://moe.gov.lk,"academic,creative,sports",rss,yes,RSS feed detected,unknown,verified,https://moe.gov.lk/en/welcome/,2026-12-11T15:50:20.938554+00:00
+src-049,National Institute of Education (NIE),government,https://www.nie.lk,academic,html,yes,HTTPError 503,unknown,inaccessible,https://www.nie.lk,2026-12-11T15:50:21.105799+00:00
+src-050,National Science Foundation (NSF),government,https://www.nsf.gov.lk,"academic,technology,business",html,unknown,Public webpage,unknown,verified,https://www.nsf.gov.lk/index.php/en/,2026-12-11T15:50:21.319922+00:00
+src-051,Sri Lanka Inventors Commission (SLIC),government,https://slic.gov.lk,"technology,academic,business",rss,yes,RSS feed detected,unknown,verified,https://slic.gov.lk,2026-12-11T15:50:21.352900+00:00
+src-052,National Youth Services Council (NYSC),government,https://www.nysc.lk,"creative,sports,academic",html,yes,Public webpage,unknown,verified,https://www.nysc.lk,2026-12-11T15:50:21.404151+00:00
+src-053,Industrial Development Board (IDB),government,https://idb.gov.lk,"business,technology",rss,yes,RSS feed detected,unknown,verified,https://idb.gov.lk,2026-12-11T15:50:21.639512+00:00
+src-054,Ministry of Environment Sri Lanka,government,https://env.gov.lk,"creative,academic",html,unknown,Public webpage,unknown,verified,https://env.gov.lk,2026-12-11T15:50:21.728248+00:00
+src-055,Department of Government Information (DGI),government,https://www.dgi.gov.lk,"creative,academic",html,yes,Public webpage,unknown,verified,https://www.dgi.gov.lk,2026-12-11T15:50:22.302995+00:00
+src-056,Department of Cultural Affairs Sri Lanka,government,https://www.culturaldept.gov.lk,creative,rss,yes,RSS feed detected,unknown,verified,https://www.culturaldept.gov.lk/index.php?lang=en,2026-12-11T15:50:22.360982+00:00
+src-057,Institute of Chemistry Ceylon (IChemC),academic_body,https://www.ichemc.ac.lk,academic,rss,yes,RSS feed detected,unknown,verified,https://ichemc.ac.lk/,2026-12-11T15:50:22.940231+00:00
+src-058,Institute of Biology Sri Lanka (IOBSL),academic_body,https://www.iobsl.org,academic,rss,yes,RSS feed detected,unknown,verified,https://www.iobsl.org,2026-12-11T15:50:23.067519+00:00
+src-059,Sri Lankan Junior Science Olympiad (SLJSO),academic_body,https://sljso.lk,academic,rss,yes,RSS feed detected,unknown,verified,https://sljso.lk,2026-12-11T15:50:23.614422+00:00
+src-060,Sri Lanka Association for the Advancement of Science (SLAAS),academic_body,https://www.slaas.lk,academic,rss,yes,RSS feed detected,unknown,verified,https://slaas.lk/,2026-12-11T15:50:23.768149+00:00
+src-061,Venture Engine Sri Lanka,startup_ecosystem,https://ventureengine.lk,business,rss,yes,RSS feed detected,unknown,verified,https://ventureengine.lk,2026-12-11T15:50:24.376994+00:00
+src-062,Hatch Works Sri Lanka,startup_ecosystem,https://hatch.lk,"business,technology",html,unknown,HTTPError 308,unknown,inaccessible,https://hatch.lk,2026-12-11T15:50:24.422062+00:00
+src-063,Disrupt Asia,startup_ecosystem,https://disruptasia.today,"business,technology",sitemap,yes,Sitemap in robots.txt,unknown,verified,https://disruptasia.today,2026-12-11T15:50:24.651871+00:00
+src-064,Gamer.LK,esports_body,https://gamer.lk,sports,rss,yes,RSS feed detected,unknown,verified,https://gamer.lk,2026-12-11T15:50:24.696814+00:00
+src-065,Sri Lanka Esports Association (SLESA),esports_body,https://esports.lk,sports,rss,yes,RSS feed detected,unknown,verified,https://esports.lk,2026-12-11T15:50:25.070704+00:00
+src-066,ASCENT LK Esports,esports_body,https://ascentlk.com,sports,sitemap,yes,Sitemap in robots.txt,unknown,verified,https://ascentlk.com,2026-12-11T15:50:25.178869+00:00
+src-067,Levelstair (EXE Game Dev Championship),creative_tech,https://levelstair.com,"technology,creative",rss,yes,RSS feed detected,unknown,verified,https://www.levelstair.com/,2026-12-11T15:50:25.520473+00:00
+src-068,Dilmah Conservation,corporate_ngo,https://www.dilmahconservation.org,"creative,academic",html,yes,Public webpage,unknown,verified,https://www.dilmahconservation.org,2026-12-11T15:50:25.985830+00:00
+src-069,Photographic Society of Sri Lanka / SSP,creative_body,https://www.sspfoto.lk,creative,rss,yes,RSS feed detected,unknown,verified,https://sspfoto.lk/,2026-12-11T15:50:26.526461+00:00
+src-070,IEEE IES Generative AI Challenge,tech_body,https://www.ieee-ies.org,technology,html,yes,Public webpage,unknown,verified,https://www.ieee-ies.org,2026-12-11T15:50:26.736676+00:00

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "real-01",
+    "origin": "real_research",
+    "source_url": "https://www.ichemc.ac.lk/cosl",
+    "text": "Chemistry Olympiad Sri Lanka 2027\nOrganized by Institute of Chemistry Ceylon (IChemC).\nOpen to A/L school students across Sri Lanka.\nApplications extended to 14 December 2026.\nRegister at https://www.ichemc.ac.lk/cosl",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "academic", "deadline_date": "2026-12-14", "has_url": true}
+  },
+  {
+    "id": "real-02",
+    "origin": "real_research",
+    "source_url": "https://www.ieee-ies.org",
+    "text": "IEEE IES Generative AI Challenge 2027\nOrganized by IEEE Industrial Electronics Society.\nHybrid AI hackathon concluding at IRAI 2027 in Colombo, Sri Lanka.\nSubmission deadline is December 31, 2026.\nRegister at https://www.ieee-ies.org",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2026-12-31", "has_url": true}
+  },
+  {
+    "id": "real-03",
+    "origin": "real_research",
+    "source_url": "https://slaio.org",
+    "text": "Sri Lanka Artificial Intelligence Olympiad (SLAIO) 2027 Kaggle Challenge\nOrganized by SLAIO.\nOpen to high-school students in Sri Lanka. Online competition on Kaggle.\nRegistration closes January 7, 2027.\nApply at https://slaio.org",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-01-07", "has_url": true}
+  },
+  {
+    "id": "real-04",
+    "origin": "real_research",
+    "source_url": "https://www.sliit.lk",
+    "text": "SLIIT Inter-School AI Grand Challenge 2027\nOrganized by SLIIT.\nTargeted at school students Grade 10 and above in Sri Lanka.\nStage 1 deadline: January 7, 2027. Grand Finale: March 4, 2027.\nDetails: https://www.sliit.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-01-07", "has_url": true}
+  },
+  {
+    "id": "real-05",
+    "origin": "real_research",
+    "source_url": "https://www.sjp.ac.lk",
+    "text": "HDR Pitching Competition ICBM 2027\nHosted by University of Sri Jayewardenepura.\nOpen to Sri Lankan PhD, DBA, and MPhil postgraduate candidates.\nPitch submission deadline: January 2, 2027. Grand Final: February 10, 2027.\nhttps://www.sjp.ac.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "business", "deadline_date": "2027-01-02", "has_url": true}
+  },
+  {
+    "id": "real-06",
+    "origin": "real_research",
+    "source_url": "https://srilankarobotics.lk",
+    "text": "Kids Drawing Robots Competition 2027\nOrganized by Sri Lanka Robotics Education.\nOpen to children aged 6-14 years across Sri Lanka.\nTopic: Robots helping People.\nDeadline: February 10, 2027.\nhttps://srilankarobotics.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-02-10", "has_url": true}
+  },
+  {
+    "id": "real-07",
+    "origin": "real_research",
+    "source_url": "https://slic.gov.lk",
+    "text": "Sahasak Nimavum 2027 International Inventions Competition\nOrganized by Sri Lanka Inventors Commission.\nOpen to school students, university students and open category inventors.\nApplication deadline: March 31, 2027.\nOnline judging and Colombo awards ceremony. https://slic.gov.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "business", "deadline_date": "2027-03-31", "has_url": true}
+  },
+  {
+    "id": "real-08",
+    "origin": "real_research",
+    "source_url": "https://uom.lk",
+    "text": "Sri Lankan Robotics Challenge (SLRC 2026)\nOrganized by Electronic Club, University of Moratuwa.\nOpen to school students and university undergraduates.\nRegistration deadline: 08 March 2026. Grand Finale: 29 March 2026.\nhttps://uom.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2026-03-08", "has_url": true}
+  },
+  {
+    "id": "real-09",
+    "origin": "real_research",
+    "source_url": "https://codefest.lk",
+    "text": "SLIIT CodeFest 2026 Capture The Flag (CTF)\nOrganized by SLIIT Faculty of Computing.\nCybersecurity CTF for school and university students in Sri Lanka.\nExtended deadline: 31 August 2026.\nhttps://codefest.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2026-08-31", "has_url": true}
+  },
+  {
+    "id": "real-10",
+    "origin": "real_research",
+    "source_url": "https://robofest.lk",
+    "text": "SLIIT Robofest 2026\nOrganized by SLIIT Faculty of Engineering.\nNational robotics competition for school, university and open tracks.\nRegistration deadline: 31 August 2026.\nhttps://robofest.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2026-08-31", "has_url": true}
+  },
+  {
+    "id": "real-11",
+    "origin": "real_research",
+    "source_url": "https://ieee.lk",
+    "text": "InnovateX 1.0 Agentic AI Hackathon\nOrganized by IEEE Student Branch, Sabaragamuwa University of Sri Lanka.\nInter-university hackathon for undergraduates.\nRegistration cutoff: 25 August 2026. Final Round: 19 September 2026.\nhttps://ieee.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2026-08-25", "has_url": true}
+  },
+  {
+    "id": "real-12",
+    "origin": "real_research",
+    "source_url": "https://yai.sg",
+    "text": "Young AI Singapore Online AI Hackathon for Sri Lankan Students\nOpen to students ages 7-24 across school and university divisions.\nRegistration deadline: January 2, 2027. Submission deadline: January 9, 2027.\nhttps://yai.sg",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-01-02", "has_url": true}
+  },
+  {
+    "id": "real-13",
+    "origin": "real_research",
+    "source_url": "https://www.nsf.gov.lk",
+    "text": "NSF Technology Development Grant Scheme 2027\nConducted by National Science Foundation of Sri Lanka.\nStartup and innovation commercialization challenge for Sri Lankan citizens.\nGrants up to Rs. 10,000,000.\nApply via https://www.nsf.gov.lk",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "business", "deadline_date": null, "has_url": true, "prize_amount": 10000000}
+  },
+  {
+    "id": "real-14",
+    "origin": "real_research",
+    "source_url": "https://ascentlk.com",
+    "text": "ASCENT 2027 Student VALORANT Esports Championship\nColombo student esports tournament open to school and university teams in Sri Lanka.\nOnline qualifiers and LAN finals in Colombo.\nhttps://ascentlk.com",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "sports", "deadline_date": null, "has_url": true}
+  },
+  {
+    "id": "real-15",
+    "origin": "real_research",
+    "source_url": "https://levelstair.com",
+    "text": "EXE 2027 Sri Lanka National Game Development Championship\nOrganized by Levelstair.\nOpen to Sri Lankan school and university students.\nOnline submissions via itch.io.\nhttps://levelstair.com",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": null, "has_url": true}
+  },
+  {
+    "id": "synth-16",
+    "origin": "synthetic_eval",
+    "source_url": "https://cmb.ac.lk/news/hack",
+    "text": "Colombo FinTech Ideathon 2027\nOrganized by University of Colombo.\nOpen to university undergraduates across Sri Lanka.\nPrize pool: Rs. 500,000.\nRegister before 2027-02-18 at https://cmb.ac.lk/fintech-2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-02-18", "has_url": true, "prize_amount": 500000}
+  },
+  {
+    "id": "synth-17",
+    "origin": "synthetic_eval",
+    "source_url": "https://env.gov.lk/photo",
+    "text": "Soba Seya Environmental Photography Competition 2027\nConducted by Ministry of Environment.\nOpen to all Sri Lankan citizens and school students.\nCash prize LKR 250,000.\nEntries close on 15 April 2027.\nhttps://env.gov.lk/soba-seya",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "creative", "deadline_date": "2027-04-15", "has_url": true, "prize_amount": 250000}
+  },
+  {
+    "id": "synth-18",
+    "origin": "synthetic_eval",
+    "source_url": "https://pdn.ac.lk/events/debate",
+    "text": "Peradeniya Inter-University Debate Championship 2027\nHosted by University of Peradeniya.\nPhysical tournament open to undergraduate teams.\nClosing date: 22 March 2027.\nhttps://pdn.ac.lk/debate2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "academic", "deadline_date": "2027-03-22", "has_url": true}
+  },
+  {
+    "id": "synth-19",
+    "origin": "synthetic_eval",
+    "source_url": "https://nysc.lk/film",
+    "text": "Cinewave Short Film Competition 2027\nOrganized by National Youth Services Council.\nOpen to young Sri Lankan filmmakers aged 16-40.\nPrize pool Rs. 1,000,000.\nSubmission deadline: 10 May 2027.\nhttps://nysc.lk/cinewave",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "creative", "deadline_date": "2027-05-10", "has_url": true, "prize_amount": 1000000}
+  },
+  {
+    "id": "synth-20",
+    "origin": "synthetic_eval",
+    "source_url": "https://slasscom.lk/startup",
+    "text": "SLASSCOM Startup Pitching Challenge 2027\nPresented by SLASSCOM.\nOpen to Sri Lankan tech founders and graduates.\nHybrid event in Colombo. Apply by 28 February 2027.\nhttps://slasscom.lk/pitch2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "business", "deadline_date": "2027-02-28", "has_url": true}
+  },
+  {
+    "id": "synth-21",
+    "origin": "synthetic_eval",
+    "source_url": "https://moe.gov.lk/si-comp",
+    "text": "ශ්‍රී ලංකා පාසල් ගණිත ඔලිම්පියාඩ් තරඟාවලිය 2027\nOrganized by Ministry of Education.\nපාසල් සිසුන් සඳහා.\nDeadline: 2027-03-05.\nhttps://moe.gov.lk/math-olympiad",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "academic", "deadline_date": "2027-03-05", "has_url": true}
+  },
+  {
+    "id": "synth-22",
+    "origin": "synthetic_eval",
+    "source_url": "https://jfn.ac.lk/ta-hack",
+    "text": "இலங்கை பல்கலைக்கழக ஹேக்கத்தான் போட்டி 2027\nOrganized by University of Jaffna.\nOpen to university students in Sri Lanka.\nDeadline: 2027-04-01.\nhttps://jfn.ac.lk/hack2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-04-01", "has_url": true}
+  },
+  {
+    "id": "synth-23",
+    "origin": "synthetic_eval",
+    "source_url": "https://kln.ac.lk/business-case",
+    "text": "Kelaniya Marketing Case Study Competition 2027\nOrganized by University of Kelaniya.\nOpen to A/L and undergraduate students.\nPrize: Rs. 150,000.\nDeadline: 12 June 2027.\nhttps://kln.ac.lk/case2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "business", "deadline_date": "2027-06-12", "has_url": true, "prize_amount": 150000}
+  },
+  {
+    "id": "synth-24",
+    "origin": "synthetic_eval",
+    "source_url": "https://uom.lk/notices/vacancy",
+    "text": "Vacancy for Senior Lecturer in Civil Engineering\nUniversity of Moratuwa invites applications for the post of Senior Lecturer.\nClosing date: 2027-01-30.\nhttps://uom.lk/vacancies",
+    "expected": {"is_competition": false, "is_sri_lanka_relevant": true}
+  },
+  {
+    "id": "synth-25",
+    "origin": "synthetic_eval",
+    "source_url": "https://sliit.lk/procurement/tender",
+    "text": "Procurement Bid Invitation for Laboratory Equipment\nSLIIT invites sealed tenders from registered suppliers in Colombo.\nDeadline: 2027-02-01.",
+    "expected": {"is_competition": false, "is_sri_lanka_relevant": true}
+  },
+  {
+    "id": "synth-26",
+    "origin": "synthetic_eval",
+    "source_url": "https://cmb.ac.lk/timetable",
+    "text": "Semester Timetable Update for Faculty of Science\nUniversity of Colombo semester timetable for 2027 has been published.",
+    "expected": {"is_competition": false, "is_sri_lanka_relevant": true}
+  },
+  {
+    "id": "synth-27",
+    "origin": "synthetic_eval",
+    "source_url": "https://example.org/global-photo",
+    "text": "European Alpine Hiking Photo Contest 2027\nOpen strictly to residents of Switzerland and Austria.\nRegistration closes 2027-05-01.",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": false}
+  },
+  {
+    "id": "synth-28",
+    "origin": "synthetic_eval",
+    "source_url": "https://nsbm.ac.lk/uiux",
+    "text": "NSBM Graphic Design & UI/UX Challenge 2027\nHosted by NSBM Green University.\nOpen to all school and undergraduate designers in Sri Lanka.\nOnline submission deadline: 19 March 2027.\nPrize: Rs. 300,000.\nhttps://nsbm.ac.lk/uiux2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "creative", "deadline_date": "2027-03-19", "has_url": true, "prize_amount": 300000}
+  },
+  {
+    "id": "synth-29",
+    "origin": "synthetic_eval",
+    "source_url": "https://iobsl.org/slbo2027",
+    "text": "Sri Lankan Biology Olympiad 2027\nOrganized by Institute of Biology Sri Lanka.\nOpen to A/L science school students.\nApplication deadline: 2027-05-25.\nhttps://iobsl.org/slbo2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "academic", "deadline_date": "2027-05-25", "has_url": true}
+  },
+  {
+    "id": "synth-30",
+    "origin": "synthetic_eval",
+    "source_url": "https://gamer.lk/championship",
+    "text": "Sri Lanka National Esports Championship 2027\nPresented by Gamer.LK.\nGaming tournament open to all Sri Lankan players.\nPrize pool Rs. 750,000.\nRegistration closes 2027-07-10.\nhttps://gamer.lk/nesc2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "sports", "deadline_date": "2027-07-10", "has_url": true, "prize_amount": 750000}
+  },
+  {
+    "id": "synth-31",
+    "origin": "synthetic_eval",
+    "source_url": "https://ieee.lk/datathon",
+    "text": "IEEE Sri Lanka National Datathon 2027\nOrganized by IEEE Sri Lanka Section.\nMachine learning and AI competition for undergraduates.\nDeadline: 2027-08-14.\nhttps://ieee.lk/datathon2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "technology", "deadline_date": "2027-08-14", "has_url": true}
+  },
+  {
+    "id": "synth-32",
+    "origin": "synthetic_eval",
+    "source_url": "https://dgi.gov.lk/essay",
+    "text": "Asidisi Vidumaga National Essay Competition 2027\nConducted by Department of Government Information Sri Lanka.\nOpen to school students Grade 6-13.\nEntries close on 30 June 2027.\nhttps://dgi.gov.lk/asidisi2027",
+    "expected": {"is_competition": true, "is_sri_lanka_relevant": true, "category_slug": "academic", "deadline_date": "2027-06-30", "has_url": true}
+  }
+]
